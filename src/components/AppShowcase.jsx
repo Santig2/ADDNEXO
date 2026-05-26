@@ -5,12 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const HIGHLIGHTS = [
-  { label: 'Dashboard operativo', desc: 'Vista unificada de todos tus KPIs en un solo panel.' },
-  { label: 'Inventario en vivo', desc: 'Stock actualizado al instante con cada movimiento.' },
-  { label: 'Facturación express', desc: 'Genera y envía facturas en segundos, no en horas.' },
-  { label: 'Reportes listos', desc: 'Exporta reportes financieros con un clic.' },
-]
+
 
 function AppShowcase() {
   const { t } = useTranslation();

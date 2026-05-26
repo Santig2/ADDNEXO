@@ -5,12 +5,13 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const STATS = [
-  { value: 10, suffix: '+', label: 'Módulos integrados' },
-  { value: 100, suffix: '%', label: 'Procesos automatizados' },
-  { value: 99, suffix: '%', label: 'Trazabilidad End-to-End' },
-  { value: 24, suffix: '/7', label: 'Datos en tiempo real' },
-]
+const STAT_VALUES = [
+  { value: 10, suffix: '+' },
+  { value: 100, suffix: '%' },
+  { value: 99, suffix: '%' },
+  { value: 24, suffix: '/7' },
+];
+
 
 function Stats() {
   const { t } = useTranslation()
@@ -21,7 +22,7 @@ function Stats() {
     let ctx = gsap.context(() => {
     numRefs.current.forEach((el, i) => {
       if (!el) return
-      const target = STATS[i].value
+      const target = STAT_VALUES[i].value
       ScrollTrigger.create({
         trigger: sectionRef.current,
         start: 'top 80%',
@@ -58,13 +59,13 @@ function Stats() {
 
   return (
     <section className="stats" ref={sectionRef}>
-      <p className="stats__headline">La plataforma que transforma cómo operan las empresas</p>
+      <p className="stats__headline">{t('stats.headline')}</p>
       <div className="stats__grid">
-        {STATS.map((s, i) => (
+        {t('stats.items', { returnObjects: true }).map((s, i) => (
           <div key={i} className="stats__item">
             <div className="stats__number">
-              <span ref={(el) => (numRefs.current[i] = el)}>{s.value}</span>
-              {s.suffix}
+              <span ref={(el) => (numRefs.current[i] = el)}>{STAT_VALUES[i].value}</span>
+              {STAT_VALUES[i].suffix}
             </div>
             <div className="stats__label">{s.label}</div>
           </div>

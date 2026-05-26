@@ -1,21 +1,22 @@
 import { useTranslation } from 'react-i18next'
-const FOOTER_LINKS = {
-  Plataforma: [
-    { label: 'Características', href: '/#caracteristicas' },
-    { label: 'Módulos', href: '/#modulos' },
-    { label: 'Cómo funciona', href: '/#como-funciona' },
-    { label: 'Beneficios', href: '/#beneficios' },
+const getFooterLinks = (t) => ({
+  [t('footer.col1')]: [
+    { label: t('footer.links.features'), href: '/#caracteristicas' },
+    { label: t('footer.links.modules'), href: '/#modulos' },
+    { label: t('footer.links.howItWorks'), href: '/#como-funciona' },
+    { label: t('footer.links.benefits'), href: '/#beneficios' },
   ],
-  Empresa: [
-    { label: 'Acerca de ADD Strategic', href: '#' },
-    { label: 'Contacto', href: '/contacto' },
-    { label: 'Solicitar Demo', href: '/contacto' },
+  [t('footer.col2')]: [
+    { label: t('footer.links.about'), href: '#' },
+    { label: t('footer.links.contact'), href: '/contacto' },
+    { label: t('footer.links.demo'), href: '/contacto' },
   ],
-  Legal: [
-    { label: 'Política de Privacidad', href: '#' },
-    { label: 'Términos de Uso', href: '#' },
+  [t('footer.col3')]: [
+    { label: t('footer.links.privacy'), href: '#' },
+    { label: t('footer.links.terms'), href: '#' },
   ],
-}
+});
+
 
 function Footer() {
   const { t } = useTranslation()
@@ -28,7 +29,7 @@ function Footer() {
             <img src="/addstrategic-blanco.png" alt="ADDNEXO by ADD Strategic" />
           </a>
           <p className="footer__tagline">
-            ADDNEXO ERP: El sistema ligero para centralizar, automatizar y optimizar toda la operación de tu empresa (Inventario, Ventas y Facturación).
+            {t('footer.tagline')}
           </p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: '1rem' }}>
             <a href="https://addstrategic.com" target="_blank" rel="noreferrer" className="footer__email">
@@ -47,7 +48,7 @@ function Footer() {
         </div>
 
         <div className="footer__links">
-          {Object.entries(FOOTER_LINKS).map(([group, links]) => (
+          {Object.entries(getFooterLinks(t)).map(([group, links]) => (
             <div key={group} className="footer__col">
               <h4 className="footer__col-title">{group}</h4>
               <ul>
@@ -65,7 +66,7 @@ function Footer() {
 
       <div className="footer__bottom">
         <div className="container footer__bottom-inner">
-          <p>© {new Date().getFullYear()} <a href="https://addstrategic.com" target="_blank" rel="noreferrer">ADDSTRATEGIC LLC</a> - Todos los derechos reservados.</p>
+          <p>© {new Date().getFullYear()} <a href="https://addstrategic.com" target="_blank" rel="noreferrer">ADDSTRATEGIC LLC</a> - {t('footer.copyright1')}</p>
         </div>
       </div>
     </footer>

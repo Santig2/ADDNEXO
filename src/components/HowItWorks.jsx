@@ -5,26 +5,6 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const STEPS = [
-  {
-    number: '01',
-    title: 'Centraliza tu información',
-    desc: 'Importa tus datos actuales y conecta todos tus procesos: inventario, clientes, proveedores y productos en una sola plataforma.',
-    tag: 'Configuración inicial',
-  },
-  {
-    number: '02',
-    title: 'Automatiza tus procesos',
-    desc: 'El sistema genera facturas, actualiza el stock, registra pagos y emite alertas automáticamente. Tú te enfocas en crecer.',
-    tag: 'Automatización',
-  },
-  {
-    number: '03',
-    title: 'Decide con datos reales',
-    desc: 'Accede a reportes financieros, trazabilidad de despachos y análisis operativo en tiempo real para tomar mejores decisiones.',
-    tag: 'Análisis y control',
-  },
-]
 
 function HowItWorks() {
   const { t } = useTranslation()
@@ -63,18 +43,18 @@ function HowItWorks() {
     <section className="hiw" id="como-funciona" ref={sectionRef}>
       <div className="container">
         <div className="section-header">
-          <span className="section-tag">Proceso</span>
-          <h2 className="section-title">De la implementación<br />a los resultados en 3 pasos</h2>
+          <span className="section-tag">{t('howItWorks.badge')}</span>
+          <h2 className="section-title">{t('howItWorks.title1')}<br />{t('howItWorks.title2')}</h2>
           <p className="section-subtitle">
-            Diseñado para que cualquier empresa pueda adoptar el sistema rápidamente, sin meses de configuración ni consultoría costosa.
+            {t('howItWorks.subtitle')}
           </p>
         </div>
 
         <div className="hiw__steps">
-          {STEPS.map((step, i) => (
+          {t('howItWorks.steps', { returnObjects: true }).map((step, i) => (
             <div key={i} className="hiw__step">
-              <div className="hiw__step-number">{step.number}</div>
-              {i < STEPS.length - 1 && <div className="hiw__connector" aria-hidden="true" />}
+              <div className="hiw__step-number">{`0${i + 1}`}</div>
+              {i < 2 && <div className="hiw__connector" aria-hidden="true" />}
               <span className="hiw__step-tag">{step.tag}</span>
               <h3 className="hiw__step-title">{step.title}</h3>
               <p className="hiw__step-desc">{step.desc}</p>

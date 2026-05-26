@@ -5,18 +5,6 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const PROBLEMS = [
-  'Descontrol total del inventario y la mercancía',
-  'Dependencia excesiva e ineficiente de Excel',
-  'Errores en facturación y cálculos manuales',
-  'Sin seguimiento real a pagos y cobros',
-  'Pérdida de información histórica clave',
-  'Falta de trazabilidad en los despachos',
-  'Procesos lentos que frenan el crecimiento',
-  'Decisiones tomadas sin datos reales',
-  'Duplicidad y contradicción de información',
-  'Errores humanos de transcripción costosos',
-]
 
 function Problems() {
   const { t } = useTranslation()
@@ -56,20 +44,20 @@ function Problems() {
       <div className="container problems__inner">
 
         <div className="problems__header">
-          <span className="section-tag section-tag--lime">¿Te suena familiar?</span>
+          <span className="section-tag section-tag--lime">{t('problems.badge')}</span>
           <h2 className="section-title section-title--white">
-            Los problemas que<br />estamos resolviendo
+            {t('problems.title1')}<br />{t('problems.title2')}
           </h2>
           <p className="section-subtitle section-subtitle--muted">
-            Muchas empresas operan con estos problemas a diario sin saber que existe una mejor forma. Nosotros la construimos.
+            {t('problems.subtitle')}
           </p>
           <a href="#contacto" className="btn btn--lime" style={{ marginTop: '2rem', display: 'inline-block' }}>
-            Quiero resolverlos →
+            {t('problems.cta')}
           </a>
         </div>
 
         <ul className="problems__list">
-          {PROBLEMS.map((p, i) => (
+          {t('problems.items', { returnObjects: true }).map((p, i) => (
             <li key={i} className="problems__item">
               <span className="problems__x" aria-hidden="true">✕</span>
               <span>{p}</span>

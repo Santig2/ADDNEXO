@@ -26,14 +26,22 @@ const resources = {
         subtitle: 'El ERP ligero diseñado para controlar inventario, ventas, despachos y facturación. Elimina el Excel, automatiza procesos críticos y toma decisiones con datos en tiempo real.',
         ctaPrimary: 'Comenzar ahora',
         ctaSecondary: 'Ver cómo funciona',
-        videoPlaceholder: 'VIDEO DE PRESENTACIÓN'
+        videoPlaceholder: 'VIDEO DE PRESENTACIÓN',
+        slides: [
+          { label: "Dashboard operativo principal" },
+          { label: "Panel de operaciones e inventario" },
+          { label: "Módulo de administración y reportes" },
+          { label: "Vista de la plataforma pública" }
+        ]
       },
       stats: {
-        headline: 'Diseñado para empresas que necesitan velocidad y control total',
-        s1: '+ Horas semanales ahorradas en procesos manuales',
-        s2: '% Reducción en errores de facturación e inventario',
-        s3: 'Trazabilidad End-to-End en despachos y entregas',
-        s4: '% Control total de flujo de caja y cuentas'
+        headline: 'La plataforma que transforma cómo operan las empresas',
+        items: [
+          { label: 'Módulos integrados' },
+          { label: 'Procesos automatizados' },
+          { label: 'Trazabilidad End-to-End' },
+          { label: 'Datos en tiempo real' }
+        ]
       },
       features: {
         badge: 'Funcionalidades',
@@ -54,39 +62,86 @@ const resources = {
         f6Desc: 'Análisis financiero en tiempo real con reportes exportables. Toma decisiones estratégicas con datos concretos.'
       },
       problems: {
-        badge: 'El problema actual',
-        title1: 'La gestión fragmentada',
-        titleAccent: 'cuesta tiempo y dinero',
-        title2: '',
-        subtitle: 'Llevar el control en hojas de cálculo o sistemas desconectados genera cuellos de botella que limitan el crecimiento.',
-        p1: 'Descontrol de inventario y pérdidas por falta de trazabilidad.',
-        p2: 'Uso excesivo e ineficiente de Excel para cálculos complejos.',
-        p3: 'Errores humanos en facturación y retrasos en cobranzas.',
-        p4: 'Falta de seguimiento riguroso a pagos y flujo de caja.',
-        p5: 'Pérdida de información histórica clave para análisis.',
-        p6: 'Toma de decisiones lenta por falta de datos en tiempo real.'
+        badge: '¿Te suena familiar?',
+        title1: 'Los problemas que',
+        title2: 'estamos resolviendo',
+        subtitle: 'Muchas empresas operan con estos problemas a diario sin saber que existe una mejor forma. Nosotros la construimos.',
+        cta: 'Quiero resolverlos →',
+        items: [
+          'Descontrol total del inventario y la mercancía',
+          'Dependencia excesiva e ineficiente de Excel',
+          'Errores en facturación y cálculos manuales',
+          'Sin seguimiento real a pagos y cobros',
+          'Pérdida de información histórica clave',
+          'Falta de trazabilidad en los despachos',
+          'Procesos lentos que frenan el crecimiento',
+          'Decisiones tomadas sin datos reales',
+          'Duplicidad y contradicción de información',
+          'Errores humanos de transcripción costosos'
+        ]
       },
       howItWorks: {
-        badge: 'Cómo funciona',
-        title: '3 pasos para transformar tu operación',
-        s1Title: 'Integra tu inventario',
-        s1Desc: 'Sube tu catálogo de productos y establece niveles de stock. El Kardex digital comenzará a rastrear cada movimiento de entrada y salida automáticamente.',
-        s2Title: 'Centraliza tus ventas',
-        s2Desc: 'Registra clientes, genera proformas y conviértelas en facturas con un clic. El inventario se descontará en tiempo real sin cálculos manuales.',
-        s3Title: 'Controla y despacha',
-        s3Desc: 'Gestiona los estados de los pedidos, asigna despachos y mantén un control financiero estricto de los pagos y cuentas por cobrar.'
+        badge: 'Proceso',
+        title1: 'De la implementación',
+        title2: 'a los resultados en 3 pasos',
+        subtitle: 'Diseñado para que cualquier empresa pueda adoptar el sistema rápidamente, sin meses de configuración ni consultoría costosa.',
+        steps: [
+          {
+            title: 'Centraliza tu información',
+            desc: 'Importa tus datos actuales y conecta todos tus procesos: inventario, clientes, proveedores y productos en una sola plataforma.',
+            tag: 'Configuración inicial'
+          },
+          {
+            title: 'Automatiza tus procesos',
+            desc: 'El sistema genera facturas, actualiza el stock, registra pagos y emite alertas automáticamente. Tú te enfocas en crecer.',
+            tag: 'Automatización'
+          },
+          {
+            title: 'Decide con datos reales',
+            desc: 'Accede a reportes financieros, trazabilidad de despachos y análisis operativo en tiempo real para tomar mejores decisiones.',
+            tag: 'Análisis y control'
+          }
+        ]
       },
       benefits: {
         badge: 'Beneficios',
-        title: '¿Por qué elegir ADDNEXO ERP?',
-        b1Title: 'Control Absoluto',
-        b1Desc: 'Centralización total de la operación. Cero dispersión de datos.',
-        b2Title: 'Reducción de Errores',
-        b2Desc: 'Automatización inteligente que elimina fallas humanas.',
-        b3Title: 'Flujo de Caja Sano',
-        b3Desc: 'Seguimiento riguroso de pagos y deudas para mejor liquidez.',
-        b4Title: 'Toma de Decisiones',
-        b4Desc: 'Reportes y métricas en vivo para decisiones estratégicas.'
+        title1: 'El impacto real en',
+        title2: 'tu operación',
+        subtitle: 'Empresas que implementan el sistema reportan resultados concretos en las primeras semanas.',
+        items: [
+          {
+            title: 'Centralización total',
+            desc: 'Un solo sistema para toda tu operación. Sin silos de información, sin fricciones entre departamentos.'
+          },
+          {
+            title: 'Automatización crítica',
+            desc: 'Los procesos repetitivos corren solos. Tu equipo se enfoca en lo que realmente agrega valor.'
+          },
+          {
+            title: 'Cero errores humanos',
+            desc: 'Reducción drástica de errores de transcripción y cálculo que cuestan dinero y tiempo cada día.'
+          },
+          {
+            title: 'Decisiones con datos',
+            desc: 'Reportes financieros y operativos en tiempo real para liderar con información, no con intuición.'
+          },
+          {
+            title: 'Trazabilidad completa',
+            desc: 'Cada producto, factura y despacho tiene un historial completo. Nunca más pierdas información crítica.'
+          },
+          {
+            title: 'Escalabilidad operativa',
+            desc: 'El sistema crece con tu negocio. Agrega módulos y usuarios según las necesidades de tu empresa.'
+          },
+          {
+            title: 'Mayor productividad',
+            desc: 'Menos tiempo en tareas manuales, más tiempo en estrategia. Tu equipo hace más con menos esfuerzo.'
+          },
+          {
+            title: 'Control financiero total',
+            desc: 'Visibilidad completa sobre ingresos, egresos y cuentas por cobrar. Finanzas siempre bajo control.'
+          }
+        ]
       },
       showcase: {
         badge: 'La plataforma',
@@ -108,20 +163,25 @@ const resources = {
         title1: 'Deja de operar con Excel.',
         title2: 'Empieza a operar con inteligencia.',
         subtitle: 'Agenda una demo gratuita y descubre cómo el sistema puede transformar tu operación en días, no en meses.',
-        ctaPrimary: 'Ir al Formulario',
-        note: 'addstrategic.com • @addstrategic'
+        ctaPrimary: 'Ir al Formulario'
       },
       footer: {
         tagline: 'ADDNEXO ERP: El sistema ligero para centralizar, automatizar y optimizar toda la operación de tu empresa (Inventario, Ventas y Facturación).',
         col1: 'Plataforma',
         col2: 'Empresa',
         col3: 'Legal',
-        about: 'Acerca de ADD Strategic',
-        contact: 'Contacto',
-        privacy: 'Política de Privacidad',
-        terms: 'Términos de Uso',
-        copyright1: '© 2026 ADD Strategic Business. Todos los derechos reservados.',
-        copyright2: 'Hecho con precisión para empresas que quieren crecer.'
+        links: {
+          features: 'Características',
+          modules: 'Módulos',
+          howItWorks: 'Cómo funciona',
+          benefits: 'Beneficios',
+          about: 'Acerca de ADD Strategic',
+          contact: 'Contacto',
+          demo: 'Solicitar Demo',
+          privacy: 'Política de Privacidad',
+          terms: 'Términos de Uso'
+        },
+        copyright1: 'Todos los derechos reservados.'
       },
       contact: {
         back: '← Volver al inicio',
@@ -170,14 +230,22 @@ const resources = {
         subtitle: 'The lightweight ERP designed to control inventory, sales, shipments, and billing. Eliminate Excel, automate critical processes, and make data-driven decisions in real time.',
         ctaPrimary: 'Start now',
         ctaSecondary: 'See how it works',
-        videoPlaceholder: 'PRESENTATION VIDEO'
+        videoPlaceholder: 'PRESENTATION VIDEO',
+        slides: [
+          { label: "Main operational dashboard" },
+          { label: "Operations and inventory panel" },
+          { label: "Administration and reports module" },
+          { label: "Public platform view" }
+        ]
       },
       stats: {
-        headline: 'Designed for companies that need speed and total control',
-        s1: '+ Weekly hours saved on manual processes',
-        s2: '% Reduction in billing and inventory errors',
-        s3: 'End-to-End traceability in shipments and deliveries',
-        s4: '% Total control of cash flow and accounts'
+        headline: 'The platform that transforms how companies operate',
+        items: [
+          { label: 'Integrated modules' },
+          { label: 'Automated processes' },
+          { label: 'End-to-End traceability' },
+          { label: 'Real-time data' }
+        ]
       },
       features: {
         badge: 'Features',
@@ -198,39 +266,86 @@ const resources = {
         f6Desc: 'Real-time financial analysis with exportable reports. Make strategic decisions with concrete data.'
       },
       problems: {
-        badge: 'The current problem',
-        title1: 'Fragmented management',
-        titleAccent: 'costs time and money',
-        title2: '',
-        subtitle: 'Keeping track in spreadsheets or disconnected systems creates bottlenecks that limit growth.',
-        p1: 'Lack of inventory control and losses due to poor traceability.',
-        p2: 'Excessive and inefficient use of Excel for complex calculations.',
-        p3: 'Human errors in billing and delays in collections.',
-        p4: 'Lack of rigorous tracking of payments and cash flow.',
-        p5: 'Loss of key historical information for analysis.',
-        p6: 'Slow decision-making due to lack of real-time data.'
+        badge: 'Sound familiar?',
+        title1: 'The problems we',
+        title2: 'are solving',
+        subtitle: 'Many companies operate with these problems daily without knowing there is a better way. We built it.',
+        cta: 'I want to solve them →',
+        items: [
+          'Total lack of inventory and merchandise control',
+          'Excessive and inefficient reliance on Excel',
+          'Errors in billing and manual calculations',
+          'No real tracking of payments and collections',
+          'Loss of key historical information',
+          'Lack of traceability in shipments',
+          'Slow processes that hinder growth',
+          'Decisions made without real data',
+          'Duplication and contradiction of information',
+          'Costly human transcription errors'
+        ]
       },
       howItWorks: {
-        badge: 'How it works',
-        title: '3 steps to transform your operations',
-        s1Title: 'Integrate your inventory',
-        s1Desc: 'Upload your product catalog and set stock levels. The digital Kardex will start tracking every incoming and outgoing movement automatically.',
-        s2Title: 'Centralize your sales',
-        s2Desc: 'Register clients, generate quotes, and convert them to invoices with one click. Inventory is deducted in real time with no manual math.',
-        s3Title: 'Control and ship',
-        s3Desc: 'Manage order statuses, assign shipments, and maintain strict financial control over payments and accounts receivable.'
+        badge: 'Process',
+        title1: 'From implementation',
+        title2: 'to results in 3 steps',
+        subtitle: 'Designed so any company can adopt the system quickly, without months of setup or costly consulting.',
+        steps: [
+          {
+            title: 'Centralize your information',
+            desc: 'Import your current data and connect all your processes: inventory, clients, suppliers, and products on a single platform.',
+            tag: 'Initial setup'
+          },
+          {
+            title: 'Automate your processes',
+            desc: 'The system generates invoices, updates stock, registers payments, and issues alerts automatically. You focus on growing.',
+            tag: 'Automation'
+          },
+          {
+            title: 'Decide with real data',
+            desc: 'Access financial reports, shipment traceability, and real-time operational analysis to make better decisions.',
+            tag: 'Analysis and control'
+          }
+        ]
       },
       benefits: {
         badge: 'Benefits',
-        title: 'Why choose ADDNEXO ERP?',
-        b1Title: 'Absolute Control',
-        b1Desc: 'Total centralization of operations. Zero data dispersion.',
-        b2Title: 'Error Reduction',
-        b2Desc: 'Intelligent automation that eliminates human mistakes.',
-        b3Title: 'Healthy Cash Flow',
-        b3Desc: 'Rigorous tracking of payments and debts for better liquidity.',
-        b4Title: 'Decision Making',
-        b4Desc: 'Live reports and metrics for strategic decisions.'
+        title1: 'The real impact on',
+        title2: 'your operations',
+        subtitle: 'Companies that implement the system report concrete results in the first weeks.',
+        items: [
+          {
+            title: 'Total centralization',
+            desc: 'A single system for your entire operation. No information silos, no friction between departments.'
+          },
+          {
+            title: 'Critical automation',
+            desc: 'Repetitive processes run on their own. Your team focuses on what really adds value.'
+          },
+          {
+            title: 'Zero human errors',
+            desc: 'Drastic reduction of transcription and calculation errors that cost money and time every day.'
+          },
+          {
+            title: 'Data-driven decisions',
+            desc: 'Real-time financial and operational reports to lead with information, not intuition.'
+          },
+          {
+            title: 'Complete traceability',
+            desc: 'Every product, invoice, and shipment has a complete history. Never lose critical information again.'
+          },
+          {
+            title: 'Operational scalability',
+            desc: 'The system grows with your business. Add modules and users according to your company\'s needs.'
+          },
+          {
+            title: 'Higher productivity',
+            desc: 'Less time on manual tasks, more time on strategy. Your team does more with less effort.'
+          },
+          {
+            title: 'Total financial control',
+            desc: 'Complete visibility over income, expenses, and accounts receivable. Finances always under control.'
+          }
+        ]
       },
       showcase: {
         badge: 'The platform',
@@ -252,20 +367,25 @@ const resources = {
         title1: 'Stop operating with Excel.',
         title2: 'Start operating with intelligence.',
         subtitle: 'Schedule a free demo and discover how the system can transform your operations in days, not months.',
-        ctaPrimary: 'Go to Form',
-        note: 'addstrategic.com • @addstrategic'
+        ctaPrimary: 'Go to Form'
       },
       footer: {
         tagline: 'ADDNEXO ERP: The lightweight system to centralize, automate, and optimize your entire company operation (Inventory, Sales, and Billing).',
         col1: 'Platform',
         col2: 'Company',
         col3: 'Legal',
-        about: 'About ADD Strategic',
-        contact: 'Contact',
-        privacy: 'Privacy Policy',
-        terms: 'Terms of Use',
-        copyright1: '© 2026 ADD Strategic Business. All rights reserved.',
-        copyright2: 'Built with precision for companies looking to grow.'
+        links: {
+          features: 'Features',
+          modules: 'Modules',
+          howItWorks: 'How it works',
+          benefits: 'Benefits',
+          about: 'About ADD Strategic',
+          contact: 'Contact',
+          demo: 'Request Demo',
+          privacy: 'Privacy Policy',
+          terms: 'Terms of Use'
+        },
+        copyright1: 'All rights reserved.'
       },
       contact: {
         back: '← Back to home',

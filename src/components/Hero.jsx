@@ -6,27 +6,11 @@ import gsap from 'gsap'
 // =========================================================================
 // MOCKUPS DEL SISTEMA (AQUÍ PUEDES CAMBIAR LAS IMÁGENES QUE VAN PASANDO EN EL CARRUSEL)
 // =========================================================================
-const SLIDES = [
-  {
-    desktop: "/scs-dashboard-pc.png",
-    mobile: "/scs-dasboard1-phone.png",
-    label: "Dashboard operativo principal"
-  },
-  {
-    desktop: "/scs-dasboard1-pc.png",
-    mobile: "/scs-dasboard2-phone.png",
-    label: "Panel de operaciones e inventario"
-  },
-  {
-    desktop: "/scs-dashboard2-pc.png",
-    mobile: "/scs-homepage-phone.png",
-    label: "Módulo de administración y reportes"
-  },
-  {
-    desktop: "/scs-homepage-pc.png",
-    mobile: "/scs-homepage-phone.png",
-    label: "Vista de la plataforma pública"
-  }
+const SLIDE_IMAGES = [
+  { desktop: "/scs-dashboard-pc.png", mobile: "/scs-dasboard1-phone.png" },
+  { desktop: "/scs-dasboard1-pc.png", mobile: "/scs-dasboard2-phone.png" },
+  { desktop: "/scs-dashboard2-pc.png", mobile: "/scs-homepage-phone.png" },
+  { desktop: "/scs-homepage-pc.png", mobile: "/scs-homepage-phone.png" }
 ];
 
 function Hero() {
@@ -43,7 +27,7 @@ function Hero() {
   // Auto-play interval for the mockup carousel
   useEffect(() => {
     const timer = setInterval(() => {
-      setActiveSlide((prev) => (prev + 1) % SLIDES.length)
+      setActiveSlide((prev) => (prev + 1) % SLIDE_IMAGES.length)
     }, 4500)
     return () => clearInterval(timer)
   }, [])
@@ -120,10 +104,10 @@ function Hero() {
             <div className="mockup-desktop__address">addnexo.com/app/dashboard</div>
           </div>
           <div className="mockup-desktop__body">
-            {SLIDES.map((slide, idx) => (
+            {t('hero.slides', { returnObjects: true }).map((slide, idx) => (
               <img
                 key={idx}
-                src={slide.desktop}
+                src={SLIDE_IMAGES[idx].desktop}
                 alt={slide.label}
                 className={`mockup-image ${idx === activeSlide ? 'active' : ''}`}
                 loading={idx === 0 ? "eager" : "lazy"}
@@ -137,10 +121,10 @@ function Hero() {
           <div className="mockup-mobile__bezel">
             <div className="mockup-mobile__notch"></div>
             <div className="mockup-mobile__screen">
-              {SLIDES.map((slide, idx) => (
+              {t('hero.slides', { returnObjects: true }).map((slide, idx) => (
                 <img
                   key={idx}
-                  src={slide.mobile}
+                  src={SLIDE_IMAGES[idx].mobile}
                   alt={slide.label}
                   className={`mockup-image ${idx === activeSlide ? 'active' : ''}`}
                   loading={idx === 0 ? "eager" : "lazy"}
@@ -152,7 +136,7 @@ function Hero() {
 
         {/* Slide Indicators */}
         <div className="hero__slider-indicators">
-          {SLIDES.map((_, idx) => (
+          {SLIDE_IMAGES.map((_, idx) => (
             <button
               key={idx}
               className={`indicator-dot ${idx === activeSlide ? 'active' : ''}`}
